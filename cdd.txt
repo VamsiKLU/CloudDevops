@@ -1,0 +1,3 @@
+Continuos delivery and devops:
+
+Today i had learnt about git commands and its basics 
